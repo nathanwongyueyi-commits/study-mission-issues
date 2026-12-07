@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study Mission Lite</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="planner">
+      <header class="planner__header">
+        <p class="eyebrow">Your study planner</p>
+        <h1>Study Mission Lite</h1>
+      </header>
+
+      <form class="task-form" id="task-form">
+        <div class="field">
+          <label for="task-name">Task name</label>
+          <input id="task-name" name="task-name" type="text" required>
+        </div>
+        <fieldset class="field date-field">
+          <legend>Due date</legend>
+          <div class="date-inputs">
+            <label class="date-part" for="task-due-day">
+              Day
+              <input id="task-due-day" name="task-due-day" type="number" min="1" max="31" step="1" required>
+            </label>
+            <label class="date-part" for="task-due-month">
+              Month
+              <input id="task-due-month" name="task-due-month" type="number" min="1" max="12" step="1" required>
+            </label>
+            <label class="date-part" for="task-due-year">
+              Year
+              <input id="task-due-year" name="task-due-year" type="text" inputmode="numeric" pattern="[0-9]+" required>
+            </label>
+          </div>
+        </fieldset>
+        <button type="submit">Add</button>
+      </form>
+
+      <section class="task-section" aria-labelledby="tasks-heading">
+        <div class="task-section__header">
+          <h2 id="tasks-heading">Tasks</h2>
+          <p id="task-count" aria-live="polite">0 of 0 done</p>
+        </div>
+        <ul class="task-list" id="task-list"></ul>
+        <p class="empty-state" id="empty-state">No tasks yet. Add one to get started.</p>
+      </section>
+    </main>
+  </body>
+</html>
